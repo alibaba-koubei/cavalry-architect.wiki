@@ -43,3 +43,6 @@ Define value for property 'package': com.koubei.agen
 启动项目
 打开web模块下的类SpringBootWebApplication，这是spring-boot的主类，运行main函数
 启动成功后，浏览器中打开地址 
+[http://myapp.com:8080/cavalry-console/index.html](http://myapp.com:8080/cavalry-console/index.html)
+注意上面我们已经配置过hosts，所以myapp.com能映射到127.0.0.1即localhost
+![fdsaf](http://www.lessons4living.com/images/penclchk.gif)
