@@ -16,3 +16,4 @@ http://mydemoapp.com:8080/alipay/authcallback
 ```
 并保存。
 注意域名必须和你定的临时域名一致，不要丢了8080端口
+设置好之后点击下方提交审核
