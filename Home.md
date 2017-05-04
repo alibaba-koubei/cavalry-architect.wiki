@@ -4,14 +4,12 @@
 技能要求：javaweb开发，maven，spring-boot(基于spring的轻量级易用框架)
 
 # 一、准备工作
+点击对应的工作项了解详细步骤
 * 确保已安装 JDK1.8
 * 确保已安装 maven3
-* 创建金融云应用
-* 修改hosts文件，添加映射 127.0.0.1 myapp.com
-如果对以上准备工作有任何疑问，可点击进入详情页
-
-
-打开命令行，执行
+* [创建金融云应用](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C-%E5%88%9B%E5%BB%BA%E9%87%91%E8%9E%8D%E4%BA%91%E5%BA%94%E7%94%A8)
+* [生成应用秘钥和支付宝公钥](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C-%E7%94%9F%E6%88%90%E5%BA%94%E7%94%A8%E7%A7%98%E9%92%A5%E5%92%8C%E6%94%AF%E4%BB%98%E5%AE%9D%E5%85%AC%E9%92%A5)
+* [修改hosts文件，添加映射，设置授权回调地址](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E4%BF%AE%E6%94%B9hosts%E6%96%87%E4%BB%B6%EF%BC%8C%E6%B7%BB%E5%8A%A0%E6%98%A0%E5%B0%84)
 ```
 mvn archetype:generate -DarchetypeRepository=http://mvn.cloud.alipay.com/nexus/content/repositories/releases/ -
 DarchetypeGroupId=com.koubei.cavalry -DarchetypeArtifactId=cavalry-archetype-archetype -DarchetypeVersion=1.0
