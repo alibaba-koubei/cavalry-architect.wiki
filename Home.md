@@ -8,7 +8,7 @@
 * 确保已安装 JDK1.8
 * 确保已安装 maven3
 * [配置maven的settings.xml](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E9%85%8D%E7%BD%AEmaven%E7%9A%84settings.xml)
-* [创建开放平台应用](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C-%E5%88%9B%E5%BB%BA%E9%87%91%E8%9E%8D%E4%BA%91%E5%BA%94%E7%94%A8)
+* [创建开放平台应用](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E5%88%9B%E5%BB%BA%E5%BC%80%E6%94%BE%E5%B9%B3%E5%8F%B0%E5%BA%94%E7%94%A8)
 * [生成应用秘钥和支付宝公钥](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C-%E7%94%9F%E6%88%90%E5%BA%94%E7%94%A8%E7%A7%98%E9%92%A5%E5%92%8C%E6%94%AF%E4%BB%98%E5%AE%9D%E5%85%AC%E9%92%A5)
 * [修改hosts文件，添加映射，设置授权回调地址](https://github.com/alibaba-koubei/cavalry-architect/wiki/%E4%BF%AE%E6%94%B9hosts%E6%96%87%E4%BB%B6%EF%BC%8C%E6%B7%BB%E5%8A%A0%E6%98%A0%E5%B0%84)
 
